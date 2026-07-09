@@ -12,5 +12,4 @@
 
 ## Contato
 
-
-
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=francisco.leite@sou.unifal-mg.edu.br)

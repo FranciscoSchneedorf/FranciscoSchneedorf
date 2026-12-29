@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 ## Sobre
-**Estudante de Ciência da Computação - Unifal MG, 2° Período**
+**Estudante de Ciência da Computação - Unifal MG, 3° Período**
 
 ## Aprendendo
 
